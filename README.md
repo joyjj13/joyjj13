@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm joyjj13 👋
 
-<!--
-**joyjj13/joyjj13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical web tools for students and dorm communities, with a focus on useful workflows and clear interfaces.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Class Alarm](https://github.com/joyjj13/Class-Alarm)** — A class schedule and alarm app that helps students join online classes on time.
+- **[DormLedger](https://github.com/joyjj13/DormLedger)** — A student allowance and expense tracker with a portal for landlords to manage bills and tenants.
+- **[Dorm Ledger Hub](https://github.com/joyjj13/dorm-ledger-hub)** — A shared platform concept for student budgeting and dorm management.
+
+## Tools I've worked with
+
+`JavaScript` · `TypeScript` · `Node.js` · `Express` · `SQLite` · `HTML` · `CSS`
+
+## What I'm interested in
+
+Building helpful applications, improving the student experience, and learning by shipping projects.
+
+---
+
+Feel free to explore my repositories and see what I'm working on.
