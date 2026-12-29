@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="160" viewBox="0 0 204 160" role="img" aria-label="Winter Dev">
+  <title>Winter Dev</title>
+  <defs>
+    <pattern id="gmin-tile-blueprint-cad-dark-c1-mini-tile" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M 12 0 L 0 0 0 12" fill="none" stroke="#3f1b72" stroke-opacity="0.45" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="gmaj-tile-blueprint-cad-dark-c1-mini-tile" width="48" height="48" patternUnits="userSpaceOnUse">
+      <rect width="48" height="48" fill="url(#gmin-tile-blueprint-cad-dark-c1-mini-tile)"/>
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#3f1b72" stroke-opacity="0.75" stroke-width="0.9"/>
+    </pattern><clipPath id="tclip-tile-blueprint-cad-dark-c1-mini-tile"><rect x="15" y="46" width="174" height="73"/></clipPath>
+  </defs>
+  <style>
+    @keyframes tflk_tile-blueprint-cad-dark-c1-mini-tile { 0% { transform: translateY(-4px); opacity: 0; } 25% { opacity: 1; } 100% { transform: translateY(34px); opacity: 0; } }
+    .tflk-tile-blueprint-cad-dark-c1-mini-tile-0 { animation: tflk_tile-blueprint-cad-dark-c1-mini-tile 2.4s linear 0.00s infinite; }
+    .tflk-tile-blueprint-cad-dark-c1-mini-tile-1 { animation: tflk_tile-blueprint-cad-dark-c1-mini-tile 2.9s linear 0.32s infinite; }
+    .tflk-tile-blueprint-cad-dark-c1-mini-tile-2 { animation: tflk_tile-blueprint-cad-dark-c1-mini-tile 3.4s linear 0.64s infinite; }
+    .tflk-tile-blueprint-cad-dark-c1-mini-tile-3 { animation: tflk_tile-blueprint-cad-dark-c1-mini-tile 2.4s linear 0.96s infinite; }
+    .tflk-tile-blueprint-cad-dark-c1-mini-tile-4 { animation: tflk_tile-blueprint-cad-dark-c1-mini-tile 2.9s linear 1.28s infinite; }
+    .tflk-tile-blueprint-cad-dark-c1-mini-tile-5 { animation: tflk_tile-blueprint-cad-dark-c1-mini-tile 3.4s linear 1.60s infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .ts1-tile-blueprint-cad-dark-c1-mini-tile, .ts2-tile-blueprint-cad-dark-c1-mini-tile, .ts3-tile-blueprint-cad-dark-c1-mini-tile, .tsun-tile-blueprint-cad-dark-c1-mini-tile, .tsnd-tile-blueprint-cad-dark-c1-mini-tile, [class^="tflk-tile-blueprint-cad-dark-c1-mini-tile"], [class^="tdrp-tile-blueprint-cad-dark-c1-mini-tile"], [class^="tbar-tile-blueprint-cad-dark-c1-mini-tile"] { animation: none !important; }
+    }
+  </style>
+  
+  <rect x="0.5" y="0.5" width="203" height="159" fill="#1d0a38"/>
+  <rect x="0.5" y="0.5" width="203" height="159" fill="url(#gmaj-tile-blueprint-cad-dark-c1-mini-tile)"/>
+  <rect x="0.5" y="0.5" width="203" height="159" fill="none" stroke="#9b5ef0" stroke-width="1.2"/>
+  <rect x="6.5" y="6.5" width="191" height="147" fill="none" stroke="#9b5ef0" stroke-opacity="0.45" stroke-width="0.8"/>
+  <g stroke="#9b5ef0" stroke-opacity="0.65" stroke-width="0.8" fill="none"><circle cx="12" cy="12" r="3"/><line x1="6.5" y1="12" x2="17.5" y2="12"/><line x1="12" y1="6.5" x2="12" y2="17.5"/></g>
+  <g stroke="#9b5ef0" stroke-opacity="0.65" stroke-width="0.8" fill="none"><circle cx="192" cy="12" r="3"/><line x1="186.5" y1="12" x2="197.5" y2="12"/><line x1="192" y1="6.5" x2="192" y2="17.5"/></g>
+  <g stroke="#9b5ef0" stroke-opacity="0.65" stroke-width="0.8" fill="none"><circle cx="12" cy="148" r="3"/><line x1="6.5" y1="148" x2="17.5" y2="148"/><line x1="12" y1="142.5" x2="12" y2="153.5"/></g>
+  <g stroke="#9b5ef0" stroke-opacity="0.65" stroke-width="0.8" fill="none"><circle cx="192" cy="148" r="3"/><line x1="186.5" y1="148" x2="197.5" y2="148"/><line x1="192" y1="142.5" x2="192" y2="153.5"/></g>
+  <polygon points="27,12 104,12 104,25 99,30 22,30 22,17" fill="#9333ea"/>
+  <text x="63" y="24" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#ffffff">SNOW</text>
+  <text x="180" y="24" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" letter-spacing="0.5" fill="#9b72d4">SKY</text>
+  <line x1="16" y1="35.5" x2="188" y2="35.5" stroke="#3f1b72" stroke-dasharray="3 3" stroke-width="0.9"/>
+  
+  <rect x="14" y="45" width="176" height="75" fill="#16072b" stroke="#9b5ef0" stroke-width="1"/>
+  <g clip-path="url(#tclip-tile-blueprint-cad-dark-c1-mini-tile)">
+    <rect x="60" y="57" width="84" height="14" fill="#3f1b72"/>
+    <rect x="74" y="51" width="52" height="10" fill="#3f1b72"/>
+    <rect class="tflk-tile-blueprint-cad-dark-c1-mini-tile-0" x="50" y="63" width="4" height="4" fill="#f4ecff" shape-rendering="crispEdges"/><rect class="tflk-tile-blueprint-cad-dark-c1-mini-tile-1" x="72" y="71" width="4" height="4" fill="#9333ea" shape-rendering="crispEdges"/><rect class="tflk-tile-blueprint-cad-dark-c1-mini-tile-2" x="92" y="63" width="4" height="4" fill="#f4ecff" shape-rendering="crispEdges"/><rect class="tflk-tile-blueprint-cad-dark-c1-mini-tile-3" x="114" y="71" width="4" height="4" fill="#9333ea" shape-rendering="crispEdges"/><rect class="tflk-tile-blueprint-cad-dark-c1-mini-tile-4" x="136" y="63" width="4" height="4" fill="#f4ecff" shape-rendering="crispEdges"/><rect class="tflk-tile-blueprint-cad-dark-c1-mini-tile-5" x="156" y="71" width="4" height="4" fill="#9333ea" shape-rendering="crispEdges"/>
+    <rect x="15" y="112" width="174" height="7" fill="#3f1b72" fill-opacity="0.7"/></g>
+  <line x1="102" y1="45" x2="102" y2="120" stroke="#9b5ef0" stroke-opacity="0.2" stroke-width="1"/>
+  <line x1="14" y1="83" x2="190" y2="83" stroke="#9b5ef0" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="102" y="137" text-anchor="middle" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", Arial, sans-serif' font-size="13" font-weight="700" fill="#f4ecff">Winter Dev</text>
+  <text x="102" y="150" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.8" letter-spacing="0.4" fill="#9b72d4">SNOW · 2°C</text>
+</svg>

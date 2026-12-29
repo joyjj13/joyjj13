@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="160" viewBox="0 0 204 160" role="img" aria-label="Synth Deck">
+  <title>Synth Deck</title>
+  <defs>
+    <pattern id="gmin-tile-blueprint-cad-dark-c1-mini-tile" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M 12 0 L 0 0 0 12" fill="none" stroke="#3f1b72" stroke-opacity="0.45" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="gmaj-tile-blueprint-cad-dark-c1-mini-tile" width="48" height="48" patternUnits="userSpaceOnUse">
+      <rect width="48" height="48" fill="url(#gmin-tile-blueprint-cad-dark-c1-mini-tile)"/>
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#3f1b72" stroke-opacity="0.75" stroke-width="0.9"/>
+    </pattern><clipPath id="tclip-tile-blueprint-cad-dark-c1-mini-tile"><rect x="15" y="46" width="174" height="73"/></clipPath>
+  </defs>
+  <style>
+    @keyframes tbar_tile-blueprint-cad-dark-c1-mini-tile { 0%, 100% { transform: scaleY(0.32); } 50% { transform: scaleY(1); } }
+    .tbar-tile-blueprint-cad-dark-c1-mini-tile-0 { transform-origin: 38px 112px; animation: tbar_tile-blueprint-cad-dark-c1-mini-tile 1.00s ease-in-out 0.00s infinite; }
+    .tbar-tile-blueprint-cad-dark-c1-mini-tile-1 { transform-origin: 54px 112px; animation: tbar_tile-blueprint-cad-dark-c1-mini-tile 1.24s ease-in-out 0.08s infinite; }
+    .tbar-tile-blueprint-cad-dark-c1-mini-tile-2 { transform-origin: 70px 112px; animation: tbar_tile-blueprint-cad-dark-c1-mini-tile 1.48s ease-in-out 0.16s infinite; }
+    .tbar-tile-blueprint-cad-dark-c1-mini-tile-3 { transform-origin: 86px 112px; animation: tbar_tile-blueprint-cad-dark-c1-mini-tile 1.72s ease-in-out 0.24s infinite; }
+    .tbar-tile-blueprint-cad-dark-c1-mini-tile-4 { transform-origin: 102px 112px; animation: tbar_tile-blueprint-cad-dark-c1-mini-tile 1.00s ease-in-out 0.32s infinite; }
+    .tbar-tile-blueprint-cad-dark-c1-mini-tile-5 { transform-origin: 118px 112px; animation: tbar_tile-blueprint-cad-dark-c1-mini-tile 1.24s ease-in-out 0.40s infinite; }
+    .tbar-tile-blueprint-cad-dark-c1-mini-tile-6 { transform-origin: 134px 112px; animation: tbar_tile-blueprint-cad-dark-c1-mini-tile 1.48s ease-in-out 0.48s infinite; }
+    .tbar-tile-blueprint-cad-dark-c1-mini-tile-7 { transform-origin: 150px 112px; animation: tbar_tile-blueprint-cad-dark-c1-mini-tile 1.72s ease-in-out 0.56s infinite; }
+    .tbar-tile-blueprint-cad-dark-c1-mini-tile-8 { transform-origin: 166px 112px; animation: tbar_tile-blueprint-cad-dark-c1-mini-tile 1.00s ease-in-out 0.64s infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .ts1-tile-blueprint-cad-dark-c1-mini-tile, .ts2-tile-blueprint-cad-dark-c1-mini-tile, .ts3-tile-blueprint-cad-dark-c1-mini-tile, .tsun-tile-blueprint-cad-dark-c1-mini-tile, .tsnd-tile-blueprint-cad-dark-c1-mini-tile, [class^="tflk-tile-blueprint-cad-dark-c1-mini-tile"], [class^="tdrp-tile-blueprint-cad-dark-c1-mini-tile"], [class^="tbar-tile-blueprint-cad-dark-c1-mini-tile"] { animation: none !important; }
+    }
+  </style>
+  
+  <rect x="0.5" y="0.5" width="203" height="159" fill="#1d0a38"/>
+  <rect x="0.5" y="0.5" width="203" height="159" fill="url(#gmaj-tile-blueprint-cad-dark-c1-mini-tile)"/>
+  <rect x="0.5" y="0.5" width="203" height="159" fill="none" stroke="#9b5ef0" stroke-width="1.2"/>
+  <rect x="6.5" y="6.5" width="191" height="147" fill="none" stroke="#9b5ef0" stroke-opacity="0.45" stroke-width="0.8"/>
+  <g stroke="#9b5ef0" stroke-opacity="0.65" stroke-width="0.8" fill="none"><circle cx="12" cy="12" r="3"/><line x1="6.5" y1="12" x2="17.5" y2="12"/><line x1="12" y1="6.5" x2="12" y2="17.5"/></g>
+  <g stroke="#9b5ef0" stroke-opacity="0.65" stroke-width="0.8" fill="none"><circle cx="192" cy="12" r="3"/><line x1="186.5" y1="12" x2="197.5" y2="12"/><line x1="192" y1="6.5" x2="192" y2="17.5"/></g>
+  <g stroke="#9b5ef0" stroke-opacity="0.65" stroke-width="0.8" fill="none"><circle cx="12" cy="148" r="3"/><line x1="6.5" y1="148" x2="17.5" y2="148"/><line x1="12" y1="142.5" x2="12" y2="153.5"/></g>
+  <g stroke="#9b5ef0" stroke-opacity="0.65" stroke-width="0.8" fill="none"><circle cx="192" cy="148" r="3"/><line x1="186.5" y1="148" x2="197.5" y2="148"/><line x1="192" y1="142.5" x2="192" y2="153.5"/></g>
+  <polygon points="27,12 104,12 104,25 99,30 22,30 22,17" fill="#9333ea"/>
+  <text x="63" y="24" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#ffffff">SYNTH</text>
+  <text x="180" y="24" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" letter-spacing="0.5" fill="#9b72d4">HI-FI</text>
+  <line x1="16" y1="35.5" x2="188" y2="35.5" stroke="#3f1b72" stroke-dasharray="3 3" stroke-width="0.9"/>
+  
+  <rect x="14" y="45" width="176" height="75" fill="#230d42" stroke="#3f1b72" stroke-width="1"/>
+  <line x1="22" y1="114" x2="182" y2="114" stroke="#9b5ef0" stroke-width="1"/>
+  <rect class="tbar-tile-blueprint-cad-dark-c1-mini-tile-0" x="33" y="90" width="10" height="22" fill="#9333ea" shape-rendering="crispEdges"/><rect class="tbar-tile-blueprint-cad-dark-c1-mini-tile-1" x="49" y="70" width="10" height="42" fill="#a060fa" shape-rendering="crispEdges"/><rect class="tbar-tile-blueprint-cad-dark-c1-mini-tile-2" x="65" y="82" width="10" height="30" fill="#2dd4bf" shape-rendering="crispEdges"/><rect class="tbar-tile-blueprint-cad-dark-c1-mini-tile-3" x="81" y="60" width="10" height="52" fill="#9333ea" shape-rendering="crispEdges"/><rect class="tbar-tile-blueprint-cad-dark-c1-mini-tile-4" x="97" y="72" width="10" height="40" fill="#a060fa" shape-rendering="crispEdges"/><rect class="tbar-tile-blueprint-cad-dark-c1-mini-tile-5" x="113" y="56" width="10" height="56" fill="#2dd4bf" shape-rendering="crispEdges"/><rect class="tbar-tile-blueprint-cad-dark-c1-mini-tile-6" x="129" y="78" width="10" height="34" fill="#9333ea" shape-rendering="crispEdges"/><rect class="tbar-tile-blueprint-cad-dark-c1-mini-tile-7" x="145" y="66" width="10" height="46" fill="#a060fa" shape-rendering="crispEdges"/><rect class="tbar-tile-blueprint-cad-dark-c1-mini-tile-8" x="161" y="86" width="10" height="26" fill="#2dd4bf" shape-rendering="crispEdges"/>
+  <text x="102" y="137" text-anchor="middle" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", Arial, sans-serif' font-size="13" font-weight="700" fill="#f4ecff">Synth Deck</text>
+  <text x="102" y="150" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.8" letter-spacing="0.4" fill="#9b72d4">BPM · 96</text>
+</svg>

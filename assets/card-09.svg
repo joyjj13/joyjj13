@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="418" height="160" viewBox="0 0 418 160" role="img" aria-label="GitHub Stats for @joyjj13">
+  <title>GitHub Stats — @joyjj13</title>
+  <defs>
+    <pattern id="gmin-lstats-blueprint-cad-dark-c2-github-stats" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M 12 0 L 0 0 0 12" fill="none" stroke="#3f1b72" stroke-opacity="0.45" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="gmaj-lstats-blueprint-cad-dark-c2-github-stats" width="48" height="48" patternUnits="userSpaceOnUse">
+      <rect width="48" height="48" fill="url(#gmin-lstats-blueprint-cad-dark-c2-github-stats)"/>
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#3f1b72" stroke-opacity="0.75" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  
+  <rect x="0.5" y="0.5" width="417" height="159" fill="#1d0a38"/>
+  <rect x="0.5" y="0.5" width="417" height="159" fill="url(#gmaj-lstats-blueprint-cad-dark-c2-github-stats)"/>
+  <rect x="0.5" y="0.5" width="417" height="159" fill="none" stroke="#9b5ef0" stroke-width="1.2"/>
+  <rect x="6.5" y="6.5" width="405" height="147" fill="none" stroke="#9b5ef0" stroke-opacity="0.45" stroke-width="0.8"/>
+  <g stroke="#9b5ef0" stroke-opacity="0.65" stroke-width="0.8" fill="none"><circle cx="12" cy="12" r="3"/><line x1="6.5" y1="12" x2="17.5" y2="12"/><line x1="12" y1="6.5" x2="12" y2="17.5"/></g>
+  <g stroke="#9b5ef0" stroke-opacity="0.65" stroke-width="0.8" fill="none"><circle cx="406" cy="12" r="3"/><line x1="400.5" y1="12" x2="411.5" y2="12"/><line x1="406" y1="6.5" x2="406" y2="17.5"/></g>
+  <g stroke="#9b5ef0" stroke-opacity="0.65" stroke-width="0.8" fill="none"><circle cx="12" cy="148" r="3"/><line x1="6.5" y1="148" x2="17.5" y2="148"/><line x1="12" y1="142.5" x2="12" y2="153.5"/></g>
+  <g stroke="#9b5ef0" stroke-opacity="0.65" stroke-width="0.8" fill="none"><circle cx="406" cy="148" r="3"/><line x1="400.5" y1="148" x2="411.5" y2="148"/><line x1="406" y1="142.5" x2="406" y2="153.5"/></g>
+  <polygon points="27,12 114,12 114,25 109,30 22,30 22,17" fill="#9333ea"/>
+  <text x="68" y="24" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#ffffff">GITHUB STATS</text>
+  <text x="394" y="24" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" letter-spacing="0.5" fill="#9b72d4">@joyjj13</text>
+  <line x1="16" y1="35.5" x2="402" y2="35.5" stroke="#3f1b72" stroke-dasharray="3 3" stroke-width="0.9"/>
+  <rect x="20.0" y="48" width="88.5" height="46" fill="#230d42" stroke="#3f1b72" stroke-width="1"/>
+  <rect x="28.0" y="57" width="5" height="5" fill="#9333ea" shape-rendering="crispEdges"/>
+  <text x="37.0" y="62.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.2" font-weight="700" fill="#9b72d4">STARS</text>
+  <text x="28.0" y="84" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", Arial, sans-serif' font-size="16.5" font-weight="800" fill="#f4ecff">2</text>
+  <rect x="116.5" y="48" width="88.5" height="46" fill="#230d42" stroke="#3f1b72" stroke-width="1"/>
+  <rect x="124.5" y="57" width="5" height="5" fill="#a060fa" shape-rendering="crispEdges"/>
+  <text x="133.5" y="62.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.2" font-weight="700" fill="#9b72d4">REPOS</text>
+  <text x="124.5" y="84" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", Arial, sans-serif' font-size="16.5" font-weight="800" fill="#f4ecff">5</text>
+  <rect x="213.0" y="48" width="88.5" height="46" fill="#230d42" stroke="#3f1b72" stroke-width="1"/>
+  <rect x="221.0" y="57" width="5" height="5" fill="#2dd4bf" shape-rendering="crispEdges"/>
+  <text x="230.0" y="62.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.2" font-weight="700" fill="#9b72d4">FOLLOWERS</text>
+  <text x="221.0" y="84" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", Arial, sans-serif' font-size="16.5" font-weight="800" fill="#f4ecff">0</text>
+  <rect x="309.5" y="48" width="88.5" height="46" fill="#230d42" stroke="#3f1b72" stroke-width="1"/>
+  <rect x="317.5" y="57" width="5" height="5" fill="#fbbf24" shape-rendering="crispEdges"/>
+  <text x="326.5" y="62.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.2" font-weight="700" fill="#9b72d4">PULL REQS</text>
+  <text x="317.5" y="84" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", Arial, sans-serif' font-size="16.5" font-weight="800" fill="#f4ecff">1</text>
+  <rect x="20" y="110" width="378" height="8" fill="#3f1b72"/>
+  <rect x="20.0" y="110" width="158.1" height="8" fill="#9333ea" shape-rendering="crispEdges"/>
+  <rect x="178.1" y="110" width="146.6" height="8" fill="#a060fa" shape-rendering="crispEdges"/>
+  <rect x="324.7" y="110" width="42.4" height="8" fill="#2dd4bf" shape-rendering="crispEdges"/>
+  <rect x="367.1" y="110" width="30.9" height="8" fill="#fbbf24" shape-rendering="crispEdges"/>
+  <rect x="20.0" y="128" width="6" height="6" fill="#9333ea" shape-rendering="crispEdges"/><text x="30.0" y="134.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#cfb3f7">TypeScript 42%</text>
+  <rect x="119.1" y="128" width="6" height="6" fill="#a060fa" shape-rendering="crispEdges"/><text x="129.1" y="134.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#cfb3f7">JavaScript 39%</text>
+  <rect x="218.3" y="128" width="6" height="6" fill="#2dd4bf" shape-rendering="crispEdges"/><text x="228.3" y="134.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#cfb3f7">CSS 11%</text>
+  <rect x="276.8" y="128" width="6" height="6" fill="#fbbf24" shape-rendering="crispEdges"/><text x="286.8" y="134.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#cfb3f7">HTML 8%</text>
+</svg>

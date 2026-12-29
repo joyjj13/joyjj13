@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="160" viewBox="0 0 204 160" role="img" aria-label="Hot Brew">
+  <title>Hot Brew</title>
+  <defs>
+    <pattern id="gmin-tile-blueprint-cad-dark-c1-mini-tile" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M 12 0 L 0 0 0 12" fill="none" stroke="#3f1b72" stroke-opacity="0.45" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="gmaj-tile-blueprint-cad-dark-c1-mini-tile" width="48" height="48" patternUnits="userSpaceOnUse">
+      <rect width="48" height="48" fill="url(#gmin-tile-blueprint-cad-dark-c1-mini-tile)"/>
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#3f1b72" stroke-opacity="0.75" stroke-width="0.9"/>
+    </pattern><clipPath id="tclip-tile-blueprint-cad-dark-c1-mini-tile"><rect x="15" y="46" width="174" height="73"/></clipPath>
+  </defs>
+  <style>
+    @keyframes ts_tile-blueprint-cad-dark-c1-mini-tile { 0% { transform: translateY(4px); opacity: 0; } 45% { opacity: 0.95; } 100% { transform: translateY(-8px); opacity: 0; } }
+    .ts1-tile-blueprint-cad-dark-c1-mini-tile { animation: ts_tile-blueprint-cad-dark-c1-mini-tile 2.4s ease-out infinite; }
+    .ts2-tile-blueprint-cad-dark-c1-mini-tile { animation: ts_tile-blueprint-cad-dark-c1-mini-tile 2.4s ease-out 0.8s infinite; }
+    .ts3-tile-blueprint-cad-dark-c1-mini-tile { animation: ts_tile-blueprint-cad-dark-c1-mini-tile 2.4s ease-out 1.6s infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .ts1-tile-blueprint-cad-dark-c1-mini-tile, .ts2-tile-blueprint-cad-dark-c1-mini-tile, .ts3-tile-blueprint-cad-dark-c1-mini-tile, .tsun-tile-blueprint-cad-dark-c1-mini-tile, .tsnd-tile-blueprint-cad-dark-c1-mini-tile, [class^="tflk-tile-blueprint-cad-dark-c1-mini-tile"], [class^="tdrp-tile-blueprint-cad-dark-c1-mini-tile"], [class^="tbar-tile-blueprint-cad-dark-c1-mini-tile"] { animation: none !important; }
+    }
+  </style>
+  
+  <rect x="0.5" y="0.5" width="203" height="159" fill="#1d0a38"/>
+  <rect x="0.5" y="0.5" width="203" height="159" fill="url(#gmaj-tile-blueprint-cad-dark-c1-mini-tile)"/>
+  <rect x="0.5" y="0.5" width="203" height="159" fill="none" stroke="#9b5ef0" stroke-width="1.2"/>
+  <rect x="6.5" y="6.5" width="191" height="147" fill="none" stroke="#9b5ef0" stroke-opacity="0.45" stroke-width="0.8"/>
+  <g stroke="#9b5ef0" stroke-opacity="0.65" stroke-width="0.8" fill="none"><circle cx="12" cy="12" r="3"/><line x1="6.5" y1="12" x2="17.5" y2="12"/><line x1="12" y1="6.5" x2="12" y2="17.5"/></g>
+  <g stroke="#9b5ef0" stroke-opacity="0.65" stroke-width="0.8" fill="none"><circle cx="192" cy="12" r="3"/><line x1="186.5" y1="12" x2="197.5" y2="12"/><line x1="192" y1="6.5" x2="192" y2="17.5"/></g>
+  <g stroke="#9b5ef0" stroke-opacity="0.65" stroke-width="0.8" fill="none"><circle cx="12" cy="148" r="3"/><line x1="6.5" y1="148" x2="17.5" y2="148"/><line x1="12" y1="142.5" x2="12" y2="153.5"/></g>
+  <g stroke="#9b5ef0" stroke-opacity="0.65" stroke-width="0.8" fill="none"><circle cx="192" cy="148" r="3"/><line x1="186.5" y1="148" x2="197.5" y2="148"/><line x1="192" y1="142.5" x2="192" y2="153.5"/></g>
+  <polygon points="27,12 104,12 104,25 99,30 22,30 22,17" fill="#9333ea"/>
+  <text x="63" y="24" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#ffffff">BREW</text>
+  <text x="180" y="24" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" letter-spacing="0.5" fill="#9b72d4">HOT</text>
+  <line x1="16" y1="35.5" x2="188" y2="35.5" stroke="#3f1b72" stroke-dasharray="3 3" stroke-width="0.9"/>
+  
+  <rect x="14" y="45" width="176" height="75" fill="#230d42" stroke="#3f1b72" stroke-width="1"/>
+  <g clip-path="url(#tclip-tile-blueprint-cad-dark-c1-mini-tile)">
+    <g fill="#9333ea" shape-rendering="crispEdges">
+      <rect class="ts1-tile-blueprint-cad-dark-c1-mini-tile" x="88" y="58" width="3" height="9"/>
+      <rect class="ts2-tile-blueprint-cad-dark-c1-mini-tile" x="100" y="55" width="3" height="11"/>
+      <rect class="ts3-tile-blueprint-cad-dark-c1-mini-tile" x="112" y="58" width="3" height="9"/>
+    </g>
+    <g shape-rendering="crispEdges"><path fill="#f4ecff" d="M79.5 71.5h36v4.5h-36zM79.5 76h4.5v4.5h-4.5zM111 76h4.5v4.5h-4.5zM79.5 80.5h4.5v4.5h-4.5zM111 80.5h13.5v4.5h-13.5zM79.5 85h4.5v4.5h-4.5zM111 85h4.5v4.5h-4.5zM120 85h4.5v4.5h-4.5zM79.5 89.5h4.5v4.5h-4.5zM111 89.5h4.5v4.5h-4.5zM120 89.5h4.5v4.5h-4.5zM79.5 94h4.5v4.5h-4.5zM111 94h13.5v4.5h-13.5zM79.5 98.5h4.5v4.5h-4.5zM111 98.5h4.5v4.5h-4.5zM84 103h27v4.5h-27z"/><path fill="#fbbf24" d="M84 76h27v4.5h-27z"/><path fill="#1d0a38" d="M84 80.5h27v4.5h-27zM84 85h9v4.5h-9zM102 85h9v4.5h-9zM84 89.5h9v4.5h-9zM102 89.5h9v4.5h-9zM84 94h27v4.5h-27zM84 98.5h27v4.5h-27z"/><path fill="#9333ea" d="M93 85h9v4.5h-9zM93 89.5h9v4.5h-9z"/></g>
+    <line x1="60" y1="114" x2="144" y2="114" stroke="#9b5ef0" stroke-width="1.3"/>
+  </g>
+  <text x="102" y="137" text-anchor="middle" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", Arial, sans-serif' font-size="13" font-weight="700" fill="#f4ecff">Hot Brew</text>
+  <text x="102" y="150" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.8" letter-spacing="0.4" fill="#9b72d4">ACTIVE · 24/7</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="32" viewBox="0 0 216 32" role="img" aria-label="Styled with GitSkins">
+  <title>Styled with GitSkins</title>
+  <polygon points="6.5,0.5 215.5,0.5 215.5,25.5 209.5,31.5 0.5,31.5 0.5,6.5" fill="#1d0a38" stroke="#9b5ef0" stroke-width="1"/>
+  <rect x="10" y="9" width="14" height="14" fill="none" stroke="#9333ea" stroke-width="1.2"/>
+  <rect x="14" y="13" width="6" height="6" fill="#9333ea" shape-rendering="crispEdges"/>
+  <text x="32" y="19.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10" fill="#9b72d4">STYLED WITH</text>
+  <text x="112" y="19.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" font-weight="700" fill="#f4ecff">GITSKINS</text>
+  <text x="204" y="19.5" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10" font-weight="700" fill="#9333ea">↗</text>
+</svg>

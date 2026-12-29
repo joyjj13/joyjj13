@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="122" viewBox="0 0 846 122" role="img" aria-label="Build tools that stay calm, deterministic, and sharp on every screen.">
+  <title>MANIFESTO</title>
+  <defs>
+    <pattern id="gmin-quote-blueprint-cad-dark-c4-quote-banner" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M 12 0 L 0 0 0 12" fill="none" stroke="#3f1b72" stroke-opacity="0.45" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="gmaj-quote-blueprint-cad-dark-c4-quote-banner" width="48" height="48" patternUnits="userSpaceOnUse">
+      <rect width="48" height="48" fill="url(#gmin-quote-blueprint-cad-dark-c4-quote-banner)"/>
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#3f1b72" stroke-opacity="0.75" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+  <style>
+    @keyframes blink_quote-blueprint-cad-dark-c4-quote-banner { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.15; } }
+    .cur-quote-blueprint-cad-dark-c4-quote-banner { animation: blink_quote-blueprint-cad-dark-c4-quote-banner 1.4s steps(1, end) infinite; }
+    @media (prefers-reduced-motion: reduce) { .cur-quote-blueprint-cad-dark-c4-quote-banner { animation: none !important; } }
+  </style>
+  
+  <rect x="0.5" y="0.5" width="845" height="121" fill="#1d0a38"/>
+  <rect x="0.5" y="0.5" width="845" height="121" fill="url(#gmaj-quote-blueprint-cad-dark-c4-quote-banner)"/>
+  <rect x="0.5" y="0.5" width="845" height="121" fill="none" stroke="#9b5ef0" stroke-width="1.2"/>
+  <rect x="6.5" y="6.5" width="833" height="109" fill="none" stroke="#9b5ef0" stroke-opacity="0.45" stroke-width="0.8"/>
+  <g stroke="#9b5ef0" stroke-opacity="0.65" stroke-width="0.8" fill="none"><circle cx="12" cy="12" r="3"/><line x1="6.5" y1="12" x2="17.5" y2="12"/><line x1="12" y1="6.5" x2="12" y2="17.5"/></g>
+  <g stroke="#9b5ef0" stroke-opacity="0.65" stroke-width="0.8" fill="none"><circle cx="834" cy="12" r="3"/><line x1="828.5" y1="12" x2="839.5" y2="12"/><line x1="834" y1="6.5" x2="834" y2="17.5"/></g>
+  <g stroke="#9b5ef0" stroke-opacity="0.65" stroke-width="0.8" fill="none"><circle cx="12" cy="110" r="3"/><line x1="6.5" y1="110" x2="17.5" y2="110"/><line x1="12" y1="104.5" x2="12" y2="115.5"/></g>
+  <g stroke="#9b5ef0" stroke-opacity="0.65" stroke-width="0.8" fill="none"><circle cx="834" cy="110" r="3"/><line x1="828.5" y1="110" x2="839.5" y2="110"/><line x1="834" y1="104.5" x2="834" y2="115.5"/></g>
+  <polygon points="27,12 104,12 104,25 99,30 22,30 22,17" fill="#9333ea"/>
+  <text x="63" y="24" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#ffffff">MANIFESTO</text>
+  <text x="822" y="24" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" letter-spacing="0.5" fill="#9b72d4">NOTE // 01</text>
+  <line x1="16" y1="35.5" x2="830" y2="35.5" stroke="#3f1b72" stroke-dasharray="3 3" stroke-width="0.9"/>
+  <rect x="20" y="52" width="4" height="52" fill="#9333ea"/>
+  <text x="38" y="77" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", Arial, sans-serif' font-size="15" font-weight="700" fill="#f4ecff">Build tools that stay calm, deterministic, and sharp on every screen.</text>
+  
+  <text x="38" y="103" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10" letter-spacing="0.6" fill="#9b72d4">— ENGINEERING NOTE · 2026</text>
+</svg>
